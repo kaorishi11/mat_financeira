@@ -1,0 +1,188 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(to bottom, #CFA4E7, #CFA4E7, #CFA4E7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    display: flex;
+    background: linear-gradient(to bottom, #dbcbec, #cfb6e9, #be9fdf);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 6px 2px 10px rgba(0, 0, 0, 0.15);
+    width: 850px;
+    max-width: 95%;
+    transition: transform 0.6s, box-shadow 0.6s;
+}
+
+.container:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* ===================== LOGIN ===================== */
+.esqueda {
+    background: linear-gradient(to bottom, #a780bd, #9570af, #5F4778);
+    color: white;
+    padding: 50px 90px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.esqueda h2 {
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+.direita {
+    padding: 50px 70px;
+}
+
+.direita img {
+    height: 60px;
+    margin: 30px 30px 30px 50px;
+}
+
+h1 {
+    text-align: center;
+}
+
+/* ===================== CADASTRO ===================== */
+.direita1 {
+    background: linear-gradient(to bottom, #a780bd, #9570af, #5F4778);
+    color: white;
+    padding: 50px 90px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.direita1 h2 {
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+.esquerda1 {
+    padding: 50px 70px;
+}
+
+.esquerda1 img {
+    height: 60px;
+    margin: 30px 30px 30px 50px;
+}
+
+/* ===================== FORMULÁRIOS ===================== */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+form label {
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size: 0.95em;
+    color: #fff9f9;
+}
+
+form input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 25px;
+    outline: none;
+    transition: border 0.3s;
+}
+
+form input:focus {
+    border: 1px solid #683a8a;
+}
+
+/* ===================== BOTÃO ===================== */
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    background: #683a8a;
+    color: white;
+    font-size: 1em;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background: #B3ADE7;
+    transform: scale(1.03);
+}
+
+/* ===================== LINK CADASTRO / LOGIN ===================== */
+.login {
+    margin-top: 15px;
+    text-align: center;
+    font-size: 0.9em;
+}
+
+.login a {
+    color: #B3ADE7;
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.login a:hover {
+    color: #B3ADE7;
+}
+
+/* ===================== RESPONSIVIDADE ===================== */
+@media (max-width: 1024px) {
+  .container {
+    width: 95%;
+  }
+
+  .esqueda, .direita,
+  .esquerda1, .direita1 {
+    padding: 40px 30px;
+  }
+
+  h1 {
+    font-size: 1.8em;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 95% !important;
+    height: auto !important;
+    transform: none !important;
+  }
+  .esqueda, .direita, .esquerda1, .direita1 {
+    width: 100% !important;
+    display: block !important;
+    padding: 30px 20px !important;
+    box-sizing: border-box !important;
+  }
+  .direita, .esquerda1 {
+    order: 1 !important; 
+    text-align: center !important;
+  }
+  .esqueda, .direita1 {
+    order: 2 !important; 
+  }
+}
